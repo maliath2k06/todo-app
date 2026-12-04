@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #183153;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+#task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+#task-input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 15px;
+    background-color: #183153;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #294c78;
+}
+
+#form-message {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+#task-count {
+    margin: 20px 0;
+    color: #183153;
+    font-weight: bold;
+}
+
+#status-message {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+#status-message.error {
+    color: red;
+}
+
+#task-list {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.task-item span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.task-item.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.task-item input {
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background-color: #b02a37;
+}
+
+@media (max-width: 375px) {
+    .container {
+        padding: 15px;
+    }
+
+    #task-form {
+        gap: 6px;
+    }
+
+    #task-input {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    #task-form button {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .task-item {
+        gap: 7px;
+        padding: 10px 5px;
+    }
+
+    .delete-btn {
+        padding: 7px;
+        font-size: 12px;
+    }
+}
